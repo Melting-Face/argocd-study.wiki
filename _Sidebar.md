@@ -5,6 +5,7 @@
 **ArgoCD 축**
 
 - [argocd-bootstrap](argocd-bootstrap)
+- [first-application](first-application)
 
 **Terraform · Helm · Helmfile 축**
 
