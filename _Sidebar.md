@@ -6,6 +6,7 @@
 
 - [argocd-bootstrap](argocd-bootstrap)
 - [first-application](first-application)
+- [drift-and-selfheal](drift-and-selfheal)
 
 **Terraform · Helm · Helmfile 축**
 
