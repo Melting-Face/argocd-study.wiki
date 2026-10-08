@@ -24,7 +24,8 @@ ArgoCD·Terraform·Helm·Helmfile 네 도구를 한 저장소에서 다루는
   [첫 애플리케이션](first-application) →
   [드리프트와 self-heal](drift-and-selfheal) →
   [소스 타입 전환](argocd-source-types) →
-  [ApplicationSet 이행](applicationset-list-generator) → Airflow 배포
+  [ApplicationSet 이행](applicationset-list-generator) →
+  [Airflow 배포](airflow-on-argocd)
 - **Terraform·Helm·Helmfile 축** — [kind 위의 Terraform](terraform-on-kind),
   [스택 경계와 폭발반경](terraform-stack-boundaries),
   [Helm chart 작성](writing-a-helm-chart), Helmfile과 Terraform의 비교

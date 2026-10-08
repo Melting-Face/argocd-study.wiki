@@ -9,6 +9,7 @@
 - [drift-and-selfheal](drift-and-selfheal)
 - [argocd-source-types](argocd-source-types)
 - [applicationset-list-generator](applicationset-list-generator)
+- [airflow-on-argocd](airflow-on-argocd)
 
 **Terraform · Helm · Helmfile 축**
 
