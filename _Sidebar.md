@@ -8,6 +8,7 @@
 - [first-application](first-application)
 - [drift-and-selfheal](drift-and-selfheal)
 - [argocd-source-types](argocd-source-types)
+- [applicationset-list-generator](applicationset-list-generator)
 
 **Terraform · Helm · Helmfile 축**
 
